@@ -1,0 +1,7 @@
+#define PIN_SERIAL_IN 12
+#define PIN_CLOCK     13
+#define PIN_STROBE    14
+#define PIN_OE        15
+
+// Bezpečné piny pro 7 řádků (kompletně mimo Flash/PSRAM paměť)
+int pnpPins[7] = {16, 17, 18, 33, 34, 35, 36};
